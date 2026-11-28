@@ -1,0 +1,150 @@
+
+query,label
+"What is Python?",Simple
+"What is a variable?",Simple
+"Define artificial intelligence.",Simple
+"What is SQL?",Simple
+"What is a database?",Simple
+"What is an operating system?",Simple
+"What is a stack?",Simple
+"What is a queue?",Simple
+"What is an array?",Simple
+"What is a linked list?",Simple
+"What is cloud computing?",Simple
+"What is an IP address?",Simple
+"What is a compiler?",Simple
+"What is a function in Python?",Simple
+"What is recursion?",Simple
+"What is machine learning?",Simple
+"What is deep learning?",Simple
+"What is a neural network?",Simple
+"What is an algorithm?",Simple
+"What is a binary tree?",Simple
+"What is an API?",Simple
+"What is HTML?",Simple
+"What is CSS?",Simple
+"What is Java?",Simple
+"What is a pointer?",Simple
+"What is a database table?",Simple
+"What is normalization?",Simple
+"What is encryption?",Simple
+"What is a firewall?",Simple
+"What is a process?",Simple
+"What is a thread?",Simple
+"What is a deadlock?",Simple
+"What is a primary key?",Simple
+"What is a foreign key?",Simple
+"What is a hash function?",Simple
+"What is an object?",Simple
+"What is inheritance?",Simple
+"What is polymorphism?",Simple
+"What is a software bug?",Simple
+"What is debugging?",Simple
+"What is a loop?",Simple
+"What is a conditional statement?",Simple
+"What is a token in NLP?",Simple
+"What is a transformer?",Simple
+"What is a dataset?",Simple
+"What is an embedding?",Simple
+"What is a search engine?",Simple
+"What is a graph?",Simple
+"What is a computer network?",Simple
+"What is data mining?",Simple
+"Explain how binary search works.",Moderate
+"Compare stack and queue with examples.",Moderate
+"Write a Python program to reverse a string.",Moderate
+"Explain the difference between list and tuple.",Moderate
+"How does a hash map work?",Moderate
+"Write an SQL query to find duplicate records.",Moderate
+"Explain neural networks with an example.",Moderate
+"Compare supervised and unsupervised learning.",Moderate
+"Explain data preprocessing steps.",Moderate
+"Write a program to check whether a number is prime.",Moderate
+"Explain how recursion works with an example.",Moderate
+"Differentiate compiler and interpreter.",Moderate
+"Explain the four conditions of deadlock.",Moderate
+"Compare TCP and UDP protocols.",Moderate
+"Describe the working of a database index.",Moderate
+"Explain inheritance and polymorphism with examples.",Moderate
+"How does the TCP three-way handshake work?",Moderate
+"Explain the process of training a machine learning model.",Moderate
+"Write a program to sort a list of numbers.",Moderate
+"Explain how a hash table handles collisions.",Moderate
+"Compare SQL and NoSQL databases.",Moderate
+"Explain the working of a CPU pipeline.",Moderate
+"Describe how DNS resolves a domain name.",Moderate
+"Explain the difference between process and thread.",Moderate
+"Write a program to find the factorial of a number.",Moderate
+"Explain how a binary search tree works.",Moderate
+"Describe the steps in a compiler.",Moderate
+"Explain the concept of normalization in databases.",Moderate
+"Compare breadth-first and depth-first search.",Moderate
+"Explain how REST APIs work.",Moderate
+"Write an SQL query using joins.",Moderate
+"Explain the working of cache memory.",Moderate
+"Describe the steps of an NLP pipeline.",Moderate
+"Explain positional encoding in transformers.",Moderate
+"Compare CNN and RNN architectures.",Moderate
+"Explain how gradient descent works.",Moderate
+"Describe the working of a recommendation system.",Moderate
+"Explain how public-key encryption works.",Moderate
+"Write a program to detect duplicate elements in an array.",Moderate
+"Explain how garbage collection works.",Moderate
+"Compare symmetric and asymmetric encryption.",Moderate
+"Explain the working of a virtual machine.",Moderate
+"Describe how an operating system schedules processes.",Moderate
+"Explain the concept of database transactions.",Moderate
+"Compare linear search and binary search.",Moderate
+"Explain how a decision tree makes predictions.",Moderate
+"Describe how a web application communicates with a server.",Moderate
+"Explain how tokenization works in NLP.",Moderate
+"Compare monolithic and microservices architectures.",Moderate
+"Design a scalable distributed database system.",Complex
+"Prove that the square root of two is irrational.",Complex
+"Debug a race condition in a multithreaded application.",Complex
+"Design a fault-tolerant microservices architecture.",Complex
+"Optimize a distributed algorithm for large-scale data.",Complex
+"Derive the time complexity of a recursive algorithm.",Complex
+"Design an end-to-end fraud detection system.",Complex
+"Analyze consistency and availability trade-offs in distributed systems.",Complex
+"Design a highly scalable recommendation system.",Complex
+"Architect a distributed system with fault tolerance.",Complex
+"Prove the correctness of Dijkstra's algorithm.",Complex
+"Derive and solve the recurrence relation for merge sort.",Complex
+"Design a database system for millions of concurrent transactions.",Complex
+"Analyze the security risks of a distributed cloud architecture.",Complex
+"Optimize a neural network for limited computational resources.",Complex
+"Design a fault-tolerant distributed storage architecture.",Complex
+"Analyze the time and space complexity of a graph algorithm.",Complex
+"Develop an algorithm for detecting anomalies in streaming data.",Complex
+"Design a scalable real-time recommendation engine.",Complex
+"Evaluate consistency models for a distributed database.",Complex
+"Prove the correctness of a dynamic programming algorithm.",Complex
+"Design a compiler optimization strategy for a large codebase.",Complex
+"Analyze and optimize memory usage in a concurrent application.",Complex
+"Develop a secure authentication architecture for a cloud platform.",Complex
+"Design a machine learning pipeline for imbalanced datasets.",Complex
+"Compare distributed consensus algorithms under network failures.",Complex
+"Optimize query execution for a large-scale database.",Complex
+"Design a fault-tolerant payment processing system.",Complex
+"Analyze the trade-offs between latency, throughput, and consistency.",Complex
+"Develop a scalable architecture for real-time data processing.",Complex
+"Derive the computational complexity of a recursive graph algorithm.",Complex
+"Design an efficient parallel algorithm for matrix multiplication.",Complex
+"Analyze the convergence properties of a gradient descent algorithm.",Complex
+"Develop a strategy to prevent deadlocks in a distributed system.",Complex
+"Design a secure and scalable multi-tenant cloud architecture.",Complex
+"Optimize a transformer model for low-latency inference.",Complex
+"Evaluate different database sharding strategies at scale.",Complex
+"Design a distributed caching system with consistency guarantees.",Complex
+"Analyze the correctness of a concurrent synchronization algorithm.",Complex
+"Develop an end-to-end intrusion detection system using machine learning.",Complex
+"Design a robust data pipeline for high-volume streaming data.",Complex
+"Compare and optimize load-balancing algorithms for distributed servers.",Complex
+"Analyze the scalability limitations of a microservices architecture.",Complex
+"Design a privacy-preserving machine learning system.",Complex
+"Develop an efficient algorithm for large-scale graph traversal.",Complex
+"Analyze fault recovery strategies in distributed databases.",Complex
+"Design an adaptive resource allocation system for cloud computing.",Complex
+"Evaluate neural network architectures under memory and latency constraints.",Complex
+"Develop a distributed system that maintains availability during network partitions.",Complex

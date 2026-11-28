@@ -1,0 +1,18 @@
+# API keys
+.env
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local cache
+.cache/
+.streamlit/secrets.toml
+
+# Generated performance data
+performance_history.csv
+user_feedback.csv
+
+# OS files
+.DS_Store
